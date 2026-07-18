@@ -1,0 +1,10 @@
+# Ignore generated / local files
+build/
+logs/
+*.log
+*.o
+*.vcd
+.env
+*.swp
+*~
+.DS_Store

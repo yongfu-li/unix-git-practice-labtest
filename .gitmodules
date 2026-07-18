@@ -1,0 +1,3 @@
+[submodule "external/shared-ip"]
+	path = external/shared-ip
+	url = https://github.com/universal-verification-methodology/unix-git-shared-ip.git
